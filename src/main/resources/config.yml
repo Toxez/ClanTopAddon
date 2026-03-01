@@ -1,0 +1,75 @@
+# Опыт:
+# {clan_name_exp_N} — название клана на N месте по опыту
+# {value_exp_N} — количество опыта на N месте
+#
+# Монеты (казна):
+# {clan_name_money_N} — название клана на N месте по балансу казны
+# {value_money_N} — баланс казны на N месте
+#
+# Убийства:
+# {clan_name_kill_N} — название клана на N месте по убийствам
+# {value_kill_N} — количество убийств на N месте
+#
+# Если позиция не существует (меньше кланов чем указано)
+# отображается значение из empty-slot
+#
+# Команда:
+# /clan top exp — топ по опыту
+# /clan top money — топ по монетам в казне
+# /clan top kill — топ по убийствам
+# ══════════════════════════════════════════════════════════
+
+# для пустых позиций
+empty-slot: "<gray>--"
+
+clan-top-exp:
+  - ""
+  - "<#FACC15>★ <gray>| <white>Топ кланов по опыту"
+  - ""
+  - "<gray> <white>1. <#52C25A>{clan_name_exp_1} <gray>- <#52C25A>{value_exp_1} <#52C25A>опыта"
+  - "<gray> <white>2. <#52C25A>{clan_name_exp_2} <gray>- <#52C25A>{value_exp_2} <#52C25A>опыта"
+  - "<gray> <white>3. <#52C25A>{clan_name_exp_3} <gray>- <#52C25A>{value_exp_3} <#52C25A>опыта"
+  - "<gray> <white>4. <#52C25A>{clan_name_exp_4} <gray>- <#52C25A>{value_exp_4} <#52C25A>опыта"
+  - "<gray> <white>5. <#52C25A>{clan_name_exp_5} <gray>- <#52C25A>{value_exp_5} <#52C25A>опыта"
+  - "<gray> <white>6. <#52C25A>{clan_name_exp_6} <gray>- <#52C25A>{value_exp_6} <#52C25A>опыта"
+  - "<gray> <white>7. <#52C25A>{clan_name_exp_7} <gray>- <#52C25A>{value_exp_7} <#52C25A>опыта"
+  - "<gray> <white>8. <#52C25A>{clan_name_exp_8} <gray>- <#52C25A>{value_exp_8} <#52C25A>опыта"
+  - "<gray> <white>9. <#52C25A>{clan_name_exp_9} <gray>- <#52C25A>{value_exp_9} <#52C25A>опыта"
+  - "<gray> <white>10. <#52C25A>{clan_name_exp_10} <gray>- <#52C25A>{value_exp_10} <#52C25A>опыта"
+  - ""
+
+clan-top-money:
+  - ""
+  - "<#FACC15>⚑ <gray>| <white>Топ кланов по монетам"
+  - ""
+  - "<gray> <white>1. <#FCD05C>{clan_name_money_1} <gray>- <#FCD05C>{value_money_1} <#FCD05C>$"
+  - "<gray> <white>2. <#FCD05C>{clan_name_money_2} <gray>- <#FCD05C>{value_money_2} <#FCD05C>$"
+  - "<gray> <white>3. <#FCD05C>{clan_name_money_3} <gray>- <#FCD05C>{value_money_3} <#FCD05C>$"
+  - "<gray> <white>4. <#FCD05C>{clan_name_money_4} <gray>- <#FCD05C>{value_money_4} <#FCD05C>$"
+  - "<gray> <white>5. <#FCD05C>{clan_name_money_5} <gray>- <#FCD05C>{value_money_5} <#FCD05C>$"
+  - "<gray> <white>6. <#FCD05C>{clan_name_money_6} <gray>- <#FCD05C>{value_money_6} <#FCD05C>$"
+  - "<gray> <white>7. <#FCD05C>{clan_name_money_7} <gray>- <#FCD05C>{value_money_7} <#FCD05C>$"
+  - "<gray> <white>8. <#FCD05C>{clan_name_money_8} <gray>- <#FCD05C>{value_money_8} <#FCD05C>$"
+  - "<gray> <white>9. <#FCD05C>{clan_name_money_9} <gray>- <#FCD05C>{value_money_9} <#FCD05C>$"
+  - "<gray> <white>10. <#FCD05C>{clan_name_money_10} <gray>- <#FCD05C>{value_money_10} <#FCD05C>$"
+  - ""
+
+clan-top-kill:
+  - ""
+  - "<#C25252>⚔ <gray>| <white>Топ кланов по убийствам"
+  - ""
+  - "<gray> <white>1. <#C25252>{clan_name_kill_1} <gray>- <#C25252>{value_kill_1} <#C25252>убийств"
+  - "<gray> <white>2. <#C25252>{clan_name_kill_2} <gray>- <#C25252>{value_kill_2} <#C25252>убийств"
+  - "<gray> <white>3. <#C25252>{clan_name_kill_3} <gray>- <#C25252>{value_kill_3} <#C25252>убийств"
+  - "<gray> <white>4. <#C25252>{clan_name_kill_4} <gray>- <#C25252>{value_kill_4} <#C25252>убийств"
+  - "<gray> <white>5. <#C25252>{clan_name_kill_5} <gray>- <#C25252>{value_kill_5} <#C25252>убийств"
+  - "<gray> <white>6. <#C25252>{clan_name_kill_6} <gray>- <#C25252>{value_kill_6} <#C25252>убийств"
+  - "<gray> <white>7. <#C25252>{clan_name_kill_7} <gray>- <#C25252>{value_kill_7} <#C25252>убийств"
+  - "<gray> <white>8. <#C25252>{clan_name_kill_8} <gray>- <#C25252>{value_kill_8} <#C25252>убийств"
+  - "<gray> <white>9. <#C25252>{clan_name_kill_9} <gray>- <#C25252>{value_kill_9} <#C25252>убийств"
+  - "<gray> <white>10. <#C25252>{clan_name_kill_10} <gray>- <#C25252>{value_kill_10} <#C25252>убийств"
+  - ""
+
+messages:
+  unknown-type: "<#C25252>✘ <gray>| <white>Неизвестный тип топа. Доступно: <#52C25A>exp, money, kill"
+  usage: "<#FACC15>⌛ <gray>| <white>Использование: <#52C25A>/clan top <gray>[<#52C25A>exp<gray> | <#52C25A>money<gray> | <#52C25A>kill<gray>]"

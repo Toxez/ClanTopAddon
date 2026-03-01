@@ -1,0 +1,4 @@
+name: ClanTopAddon
+version: '${project.version}'
+main: ua.vdev.clantopaddon.ClanTopAddon
+author: Tox_8729
